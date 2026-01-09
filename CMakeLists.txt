@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 4.1)
+project(Allocator)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(Allocator main.cpp
+        include/Arena.h
+        src/Arena.cpp)
