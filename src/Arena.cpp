@@ -1,5 +1,7 @@
 #include "../include/Arena.h"
 
+#include <stdexcept>
+
 Arena::Arena() {
     m_buffer = static_cast<std::byte*>(std::malloc(ARENA_SIZE));
     if (!m_buffer) throw std::bad_alloc{};

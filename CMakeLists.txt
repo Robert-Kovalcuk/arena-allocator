@@ -5,4 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(Allocator main.cpp
         include/Arena.h
-        src/Arena.cpp)
+        src/Arena.cpp
+        include/SlabAllocator64.h
+        src/SlabAllocator64.cpp
+)

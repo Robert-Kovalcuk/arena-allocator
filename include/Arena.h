@@ -18,9 +18,11 @@ struct Arena {
     Arena(Arena&&) noexcept;
     Arena& operator=(Arena&&) noexcept;
 
-    static std::size_t max_size() noexcept;
+    static std::size_t max_size() noexcept {
+        return ARENA_SIZE;
+    };
 
-    void* alloc_bytes(const std::size_t requested_size, const std::size_t requested_alignment);
+    void* alloc_bytes(std::size_t requested_size, std::size_t requested_alignment);
     [[nodiscard]] std::size_t used() const noexcept;
     void reset() noexcept;
 
@@ -29,7 +31,7 @@ private:
     std::size_t m_used = 0;
     std::byte* m_buffer = nullptr;
 
-    std::size_t get_closest_aligned_offset(const std::size_t requested_alignment);
+    std::size_t get_closest_aligned_offset(std::size_t requested_alignment);
 };
 
 #endif
