@@ -3,9 +3,10 @@ project(Allocator)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Allocator main.cpp
+add_executable(Allocator
         include/Arena.h
         src/Arena.cpp
         include/SlabAllocator64.h
         src/SlabAllocator64.cpp
+        tests/test_slab_allocator64.cpp
 )
