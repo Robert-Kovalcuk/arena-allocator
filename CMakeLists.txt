@@ -9,4 +9,6 @@ add_executable(Allocator
         include/SlabAllocator64.h
         src/SlabAllocator64.cpp
         tests/test_slab_allocator64.cpp
+        include/allocator/slab/SlabAllocator.h
+        tests/slab_allocator_template_tests.cpp
 )

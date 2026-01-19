@@ -119,13 +119,13 @@ void test_invalid_free_middle_of_slot_throws() {
     std::cout << "*** finished\n\n";
 }
 
-int main() {
-    test_request_slot_never_returns_null();
-    test_every_slot_must_be_unique();
-    test_lifo_reuse_after_free();
-    test_multi_page_allocation_still_unique();
-    test_invalid_free_middle_of_slot_throws();
-
-    std::cout << "ALL TESTS PASSED\n";
-    return 0;
-}
+// int main() {
+//     test_request_slot_never_returns_null();
+//     test_every_slot_must_be_unique();
+//     test_lifo_reuse_after_free();
+//     test_multi_page_allocation_still_unique();
+//     test_invalid_free_middle_of_slot_throws();
+//
+//     std::cout << "ALL TESTS PASSED\n";
+//     return 0;
+// }
